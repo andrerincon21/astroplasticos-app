@@ -1,0 +1,308 @@
+/* Fondo principal */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(
+    to bottom,
+    #2b0b52,
+    #5f1d8f,
+    #8e24aa
+  );
+
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Tarjeta */
+.card {
+  width: 360px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(8px);
+
+  border-radius: 25px;
+
+  padding: 30px;
+
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Logo */
+.logo-container {
+  background-color:#5f1d8f;
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+  text-align: center;
+
+  margin-bottom: 20px;
+}
+
+/* Imagen logo */
+.logo-image {
+  width: 180px;
+
+  display: block;
+
+  margin: auto;
+}
+
+/* Círculo logo */
+.logo-circle {
+  width: 60px;
+  height: 60px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  background-color: #d6c16d;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 30px;
+  font-weight: bold;
+
+  color: #5f1d8f;
+}
+
+/* Texto logo */
+.logo-text {
+  margin-top: 10px;
+
+  color: #5f1d8f;
+
+  font-size: 24px;
+}
+
+/* Título */
+.title {
+  text-align: center;
+
+  color: white;
+
+  font-size: 30px;
+
+  margin-top: 20px;
+
+  margin-bottom: 20px;
+}
+
+/* Contenedor pedido */
+.pedido-content {
+  display: flex;
+  justify-content: flex-end;
+
+  margin-bottom: 20px;
+}
+
+/* Botón pedido */
+.btn-pedido {
+  background-color: #d6c16d;
+
+  border: none;
+
+  padding: 10px 18px;
+
+  border-radius: 20px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn-pedido:hover {
+  transform: scale(1.05);
+}
+
+/* Labels */
+label {
+  color: #f5d76e;
+
+  font-weight: bold;
+
+  font-size: 14px;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+
+  padding: 12px;
+
+  border-radius: 15px;
+
+  border: none;
+
+  margin-top: 8px;
+  margin-bottom: 15px;
+
+  outline: none;
+
+  box-sizing: border-box;
+}
+
+/* Buscador */
+.search-box {
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+}
+
+/* Botones iconos */
+.btn-icon {
+  width: 40px;
+  height: 40px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background-color: #d6c16d;
+
+  cursor: pointer;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn-icon:hover {
+  transform: scale(1.1);
+}
+
+/* Grid formulario */
+.form-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+}
+
+/* Contenedor valor */
+.price-content {
+  margin-top: 10px;
+}
+
+/* Botones CRUD */
+.buttons {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 25px;
+}
+
+/* Botones generales */
+.btn {
+  border: none;
+
+  padding: 10px 15px;
+
+  border-radius: 15px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Guardar */
+.save {
+  background-color: #4caf50;
+}
+
+/* Modificar */
+.update {
+  background-color: #2196f3;
+}
+
+/* Eliminar */
+.delete {
+  background-color: #f44336;
+}
+
+/* Botones envío */
+.delivery-buttons {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 40px;
+}
+
+/* Botón envío */
+.btn-delivery {
+  width: 45%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 20px;
+
+  background-color: #d6c16d;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn-delivery:hover {
+  background-color: #f5d76e;
+
+  transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+
+  .card {
+    width: 90%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .buttons,
+  .delivery-buttons {
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .btn-delivery {
+    width: 100%;
+  }
+}
